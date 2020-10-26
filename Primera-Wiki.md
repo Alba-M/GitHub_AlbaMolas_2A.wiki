@@ -4,6 +4,6 @@ Esto es una wiki
 
 | Tabla       |    Time      | Budget |
 | ----------- |:----------: | -----:  |
-| Arte        | 5 months    | 1.200. | 
+| Arte        | 5 months    | 1.200 | 
 | Concept     | 3 months    | 1800   |
-| Code.       | 8 month     | 20000  |
+| Code       | 8 month     | 20000  |
